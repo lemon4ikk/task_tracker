@@ -1,0 +1,359 @@
+.main {
+  min-height: 100vh;
+  padding: 2rem 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.welcome {
+  margin: 1.5rem 0;
+  font-size: 2rem;
+  color: #2d3748;
+  font-weight: bold;
+  text-align: center;
+}
+
+.container {
+  max-width: 1000px;
+  width: 90%;
+  margin: 0 auto;
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.taskSection {
+  width: 48%;
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.rectangle {
+  background-color: #f8fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: #2d3748;
+  font-weight: 600;
+  text-align: center;
+}
+
+.taskList {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.taskList li {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  border: 2px solid #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.taskList li:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: #2563eb;
+}
+
+/* Модальные окна */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background-color: #fff;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 400px;
+  position: relative;
+}
+
+.modalContent h2 {
+  font-size: 1.8rem;
+  color: #2d3748;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+.modalContent p {
+  font-size: 1.1rem;
+  color: #4a5568;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Кнопки в модалках */
+.modalContent button {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-right: 1rem;
+  min-width: 120px;
+}
+
+.modalContent button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+.modalContent button:last-child {
+  margin-top: 0;
+  margin-right: 0;
+}
+
+.modalContent button.secondary {
+  background-color: #e2e8f0;
+  color: #2d3748;
+}
+
+.modalContent button.secondary:hover {
+  background-color: #cbd5e0;
+  box-shadow: 0 8px 20px rgba(113, 128, 150, 0.2);
+}
+
+.closeButton {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background-color: #e2e8f0;
+  color: #2d3748;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.2rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.closeButton:hover {
+  background-color: #cbd5e0;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(113, 128, 150, 0.2);
+}
+
+/* Добавление задач */
+.addTaskSection {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.addTaskContainer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.addTaskContainer input {
+  width: 300px;
+  padding: 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.addTaskContainer input:focus {
+  outline: none;
+  border-color: #2563eb;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+}
+
+.addTaskContainer .addButton {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  min-width: 120px;
+}
+
+.addTaskContainer .addButton:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+/* Хедер и кнопка выхода */
+.header {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.logoutButton {
+  position: absolute;
+  top: 1rem;
+  right: 2rem;
+  background-color: #dc2626;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.logoutButton:hover {
+  background-color: #b91c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.3);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .container {
+      flex-direction: column;
+      align-items: center;
+  }
+  
+  .taskSection {
+      width: 100%;
+      margin-bottom: 2rem;
+  }
+  
+  .addTaskContainer {
+      flex-direction: column;
+      width: 100%;
+  }
+  
+  .addTaskContainer input {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: #fff;
+    color: #2d3748;
+    box-sizing: border-box;
+}
+
+.addTaskContainer input:focus {
+    outline: none;
+    border-color: #2563eb;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+}
+
+.addTaskContainer input::placeholder {
+    color: #a0aec0;
+    font-size: 0.95rem;
+}
+
+.addTaskContainer input:hover {
+    border-color: #cbd5e0;
+}
+  
+  .logoutButton {
+      position: relative;
+      top: auto;
+      right: auto;
+      margin: 1rem auto;
+      display: block;
+  }
+  
+  .header {
+      text-align: center;
+  }
+}
+
+/* Дополнительные стили для элементов задач */
+.taskItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+
+.taskText {
+  flex: 1;
+  color: #2d3748;
+  font-size: 1.1rem;
+}
+
+.taskActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.taskButton {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.taskButton.complete {
+  background-color: #10b981;
+  color: white;
+}
+
+.taskButton.complete:hover {
+  background-color: #059669;
+  transform: translateY(-1px);
+}
+
+.taskButton.delete {
+  background-color: #ef4444;
+  color: white;
+}
+
+.taskButton.delete:hover {
+  background-color: #dc2626;
+  transform: translateY(-1px);
+}
